@@ -1,0 +1,6 @@
+{
+  "name": "고속도로 교통정보 조회",
+  "description": "한국도로공사 오픈 API를 연동하여 실시간 고속도로 영업소간 소요시간, 주요 노선 교통 상황 및 실시간 정체 정보를 제공하는 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
